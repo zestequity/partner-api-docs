@@ -1,0 +1,90 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Zest Partner API",
+  "description": "Partner-facing API + webhook documentation for the Zest Equity SPaaS platform.",
+  "colors": {
+    "primary": "#0F172A",
+    "light": "#22D3EE",
+    "dark": "#0F172A"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "authentication"
+            ]
+          },
+          {
+            "group": "Concepts",
+            "pages": [
+              "concepts/data-flow",
+              "concepts/spv-requests",
+              "concepts/investors",
+              "concepts/subscriptions"
+            ]
+          },
+          {
+            "group": "Webhooks",
+            "pages": [
+              "webhooks/overview",
+              "webhooks/verification",
+              "webhooks/retries",
+              {
+                "group": "Events",
+                "pages": [
+                  "webhooks/events/spv-request-created",
+                  "webhooks/events/spv-request-completed",
+                  "webhooks/events/spv-request-rejected",
+                  "webhooks/events/spv-request-cancelled",
+                  "webhooks/events/investor-created",
+                  "webhooks/events/subscription-created",
+                  "webhooks/events/signed-form-uploaded",
+                  "webhooks/events/funding-receipt-uploaded",
+                  "webhooks/events/subscription-completed"
+                ]
+              }
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "errors",
+              "idempotency",
+              "changelog"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "openapi": "api-reference/openapi.json"
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:partners@zestequity.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Contact Sales",
+      "href": "mailto:partners@zestequity.com"
+    }
+  },
+  "footer": {
+    "socials": {
+      "website": "https://zestequity.com"
+    }
+  }
+}
